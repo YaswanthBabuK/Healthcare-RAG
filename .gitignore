@@ -1,0 +1,38 @@
+# Node / Next.js
+# Ignore the massive folder of installed packages
+node_modules/
+Industrial RAG Chatbot-20250922T165645Z-1-001/
+# Ignore the Next.js build and cache folder
+.next/
+
+# Ignore environment files containing secret keys
+.env.local
+
+# Ignore log files
+npm-debug.log*
+yarn-error.log*
+
+
+# Python
+# Ignore the virtual environment folder
+siva_env/
+venv/
+env/
+*_env/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+
+# Project-Specific
+# Ignore the downloaded Transformers.js model folder
+/models/
+
+# Ignore the large PDF document (users should add this manually)
+*.pdf
+*.zip
+*.png
+*.ipynb
+# System files
+.DS_Store
